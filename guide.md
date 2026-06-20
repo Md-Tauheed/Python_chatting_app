@@ -51,3 +51,4 @@ Socket.io is heavily used in the Node.js ecosystem for real-time chat. FastAPI, 
 4. **Final Render:** The browser automatically navigates to `GET /rooms` and attaches the cookie. FastAPI verifies the cookie using `require_user`, queries the SQLite database via SQLAlchemy, passes the resulting data to `rooms.html`, and Jinja2 renders the final page visible to the user.
 
 Enjoy exploring the codebase!
+..
